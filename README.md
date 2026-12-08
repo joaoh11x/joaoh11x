@@ -82,7 +82,7 @@ Developed as my final-year Computer Science project, the application simplifies 
 
 I'm always interested in connecting with developers, technology professionals, and companies around the world.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)]([https://www.linkedin.com/in/joao-henrique-marques-gabriel/](https://www.linkedin.com/in/jo%C3%A3o-henrique-marques-gabriel-04b91a239/))
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jo%C3%A3o-henrique-marques-gabriel-04b91a239/)
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/joaoh11x)
 
